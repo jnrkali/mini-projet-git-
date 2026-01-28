@@ -1,4 +1,5 @@
 debut projet
+<<<<<<< HEAD
 
 SURFACE LAPTOP 3@myLaptop MINGW64 ~ (master)
 $ cd Desktop
@@ -81,3 +82,5 @@ $
 
 
 le projet avance bien 
+=======
+>>>>>>> 121ba4a909cc2a41b345a7d891581b09ceba7639
